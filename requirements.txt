@@ -1,0 +1,8 @@
+Flask
+python-dotenv
+SQLAlchemy
+PyMySQL
+requests
+Pillow
+gunicorn
+cryptography
